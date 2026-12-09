@@ -7,9 +7,9 @@ in the output directory (MAKEFUN_OUTPUT_DIR, default /output).
 import os
 
 STORY = (
-    "I spent six months learning my wife's favorite song note by note, "
-    "and the night I finally played it for her, she cried and said, "
-    "'I wrote it for someone else.'"
+    "It took me six months to learn my wife's favorite song, "
+    "and she sat through the whole thing with her coat still on, "
+    "and at the last note she said, 'I wrote it for someone else.'"
 )
 
 
